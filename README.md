@@ -21,12 +21,6 @@ I'm a software engineer who's genuinely fallen for the AI space — the kind of 
 
 **Dev & infra:** ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zed1907&show_icons=true&theme=default" alt="Pratheek's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zed1907&layout=compact&theme=default" alt="Top languages" />
-</p>
 
 ## 📫 Get in touch
 
